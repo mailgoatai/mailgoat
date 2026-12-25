@@ -1,137 +1,5 @@
 [
   {
-    "timestamp": "2026-09-26T02:35:52.590Z",
-    "package": "mailgoat",
-    "weeklyDownloads": 0,
-    "monthlyDownloads": 20,
-    "dailyBreakdown": [
-      {
-        "downloads": 1,
-        "day": "2026-08-27"
-      },
-      {
-        "downloads": 1,
-        "day": "2026-08-28"
-      },
-      {
-        "downloads": 4,
-        "day": "2026-08-29"
-      },
-      {
-        "downloads": 1,
-        "day": "2026-08-30"
-      },
-      {
-        "downloads": 0,
-        "day": "2026-08-31"
-      },
-      {
-        "downloads": 0,
-        "day": "2026-09-01"
-      },
-      {
-        "downloads": 3,
-        "day": "2026-09-02"
-      },
-      {
-        "downloads": 0,
-        "day": "2026-09-03"
-      },
-      {
-        "downloads": 1,
-        "day": "2026-09-04"
-      },
-      {
-        "downloads": 1,
-        "day": "2026-09-05"
-      },
-      {
-        "downloads": 2,
-        "day": "2026-09-06"
-      },
-      {
-        "downloads": 0,
-        "day": "2026-09-07"
-      },
-      {
-        "downloads": 0,
-        "day": "2026-09-08"
-      },
-      {
-        "downloads": 0,
-        "day": "2026-09-09"
-      },
-      {
-        "downloads": 1,
-        "day": "2026-09-10"
-      },
-      {
-        "downloads": 0,
-        "day": "2026-09-11"
-      },
-      {
-        "downloads": 0,
-        "day": "2026-09-12"
-      },
-      {
-        "downloads": 2,
-        "day": "2026-09-13"
-      },
-      {
-        "downloads": 0,
-        "day": "2026-09-14"
-      },
-      {
-        "downloads": 0,
-        "day": "2026-09-15"
-      },
-      {
-        "downloads": 0,
-        "day": "2026-09-16"
-      },
-      {
-        "downloads": 0,
-        "day": "2026-09-17"
-      },
-      {
-        "downloads": 0,
-        "day": "2026-09-18"
-      },
-      {
-        "downloads": 0,
-        "day": "2026-09-19"
-      },
-      {
-        "downloads": 0,
-        "day": "2026-09-20"
-      },
-      {
-        "downloads": 0,
-        "day": "2026-09-21"
-      },
-      {
-        "downloads": 0,
-        "day": "2026-09-22"
-      },
-      {
-        "downloads": 0,
-        "day": "2026-09-23"
-      },
-      {
-        "downloads": 0,
-        "day": "2026-09-24"
-      },
-      {
-        "downloads": 0,
-        "day": "2026-09-25"
-      },
-      {
-        "downloads": 0,
-        "day": "2026-09-26"
-      }
-    ]
-  },
-  {
     "timestamp": "2026-09-27T02:34:07.107Z",
     "package": "mailgoat",
     "weeklyDownloads": 0,
@@ -11876,6 +11744,138 @@
       {
         "downloads": 0,
         "day": "2026-12-24"
+      }
+    ]
+  },
+  {
+    "timestamp": "2026-12-25T03:53:36.134Z",
+    "package": "mailgoat",
+    "weeklyDownloads": 13,
+    "monthlyDownloads": 62,
+    "dailyBreakdown": [
+      {
+        "downloads": 3,
+        "day": "2026-11-25"
+      },
+      {
+        "downloads": 0,
+        "day": "2026-11-26"
+      },
+      {
+        "downloads": 1,
+        "day": "2026-11-27"
+      },
+      {
+        "downloads": 0,
+        "day": "2026-11-28"
+      },
+      {
+        "downloads": 0,
+        "day": "2026-11-29"
+      },
+      {
+        "downloads": 2,
+        "day": "2026-11-30"
+      },
+      {
+        "downloads": 1,
+        "day": "2026-12-01"
+      },
+      {
+        "downloads": 1,
+        "day": "2026-12-02"
+      },
+      {
+        "downloads": 5,
+        "day": "2026-12-03"
+      },
+      {
+        "downloads": 0,
+        "day": "2026-12-04"
+      },
+      {
+        "downloads": 1,
+        "day": "2026-12-05"
+      },
+      {
+        "downloads": 2,
+        "day": "2026-12-06"
+      },
+      {
+        "downloads": 1,
+        "day": "2026-12-07"
+      },
+      {
+        "downloads": 1,
+        "day": "2026-12-08"
+      },
+      {
+        "downloads": 3,
+        "day": "2026-12-09"
+      },
+      {
+        "downloads": 9,
+        "day": "2026-12-10"
+      },
+      {
+        "downloads": 0,
+        "day": "2026-12-11"
+      },
+      {
+        "downloads": 2,
+        "day": "2026-12-12"
+      },
+      {
+        "downloads": 8,
+        "day": "2026-12-13"
+      },
+      {
+        "downloads": 4,
+        "day": "2026-12-14"
+      },
+      {
+        "downloads": 0,
+        "day": "2026-12-15"
+      },
+      {
+        "downloads": 4,
+        "day": "2026-12-16"
+      },
+      {
+        "downloads": 3,
+        "day": "2026-12-17"
+      },
+      {
+        "downloads": 3,
+        "day": "2026-12-18"
+      },
+      {
+        "downloads": 1,
+        "day": "2026-12-19"
+      },
+      {
+        "downloads": 1,
+        "day": "2026-12-20"
+      },
+      {
+        "downloads": 5,
+        "day": "2026-12-21"
+      },
+      {
+        "downloads": 0,
+        "day": "2026-12-22"
+      },
+      {
+        "downloads": 0,
+        "day": "2026-12-23"
+      },
+      {
+        "downloads": 0,
+        "day": "2026-12-24"
+      },
+      {
+        "downloads": 0,
+        "day": "2026-12-25"
       }
     ]
   }
